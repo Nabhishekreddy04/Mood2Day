@@ -1,0 +1,37 @@
+{
+    "name": "TripInvite",
+    "type": "object",
+    "properties": {
+        "trip_id": {
+            "type": "string",
+            "description": "ID of the trip"
+        },
+        "sender_id": {
+            "type": "string",
+            "description": "ID of user sending the invite"
+        },
+        "receiver_id": {
+            "type": "string",
+            "description": "ID of user receiving the invite"
+        },
+        "status": {
+            "type": "string",
+            "enum": [
+                "pending",
+                "accepted",
+                "rejected"
+            ],
+            "default": "pending",
+            "description": "Status of the trip invite"
+        },
+        "message": {
+            "type": "string",
+            "description": "Optional message with the invite"
+        }
+    },
+    "required": [
+        "trip_id",
+        "sender_id",
+        "receiver_id"
+    ]
+}

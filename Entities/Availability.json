@@ -1,0 +1,42 @@
+{
+    "name": "Availability",
+    "type": "object",
+    "properties": {
+        "user_id": {
+            "type": "string",
+            "description": "ID of the user setting availability"
+        },
+        "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Available date"
+        },
+        "time_slots": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "enum": [
+                    "morning",
+                    "afternoon",
+                    "evening",
+                    "full_day"
+                ]
+            },
+            "description": "Available time slots for the date"
+        },
+        "notes": {
+            "type": "string",
+            "description": "Optional notes about availability"
+        },
+        "is_active": {
+            "type": "boolean",
+            "default": true,
+            "description": "Whether this availability slot is still active"
+        }
+    },
+    "required": [
+        "user_id",
+        "date",
+        "time_slots"
+    ]
+}

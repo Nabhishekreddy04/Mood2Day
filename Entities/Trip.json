@@ -1,0 +1,99 @@
+{
+    "name": "Trip",
+    "type": "object",
+    "properties": {
+        "title": {
+            "type": "string",
+            "description": "Trip title"
+        },
+        "description": {
+            "type": "string",
+            "description": "Trip description"
+        },
+        "mood_tags": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "description": "Mood and vibe tags"
+        },
+        "location": {
+            "type": "string",
+            "description": "Trip location"
+        },
+        "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Trip date"
+        },
+        "start_time": {
+            "type": "string",
+            "description": "Start time"
+        },
+        "duration_hours": {
+            "type": "number",
+            "description": "Duration in hours"
+        },
+        "budget_min": {
+            "type": "number",
+            "description": "Minimum budget per person"
+        },
+        "budget_max": {
+            "type": "number",
+            "description": "Maximum budget per person"
+        },
+        "max_participants": {
+            "type": "number",
+            "description": "Maximum number of participants"
+        },
+        "itinerary": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "time": {
+                        "type": "string"
+                    },
+                    "activity": {
+                        "type": "string"
+                    },
+                    "location": {
+                        "type": "string"
+                    },
+                    "cost": {
+                        "type": "number"
+                    },
+                    "notes": {
+                        "type": "string"
+                    }
+                }
+            },
+            "description": "Detailed itinerary"
+        },
+        "weather_info": {
+            "type": "string",
+            "description": "Weather information for the trip"
+        },
+        "transport_info": {
+            "type": "string",
+            "description": "Transportation recommendations"
+        },
+        "is_public": {
+            "type": "boolean",
+            "default": true,
+            "description": "Whether the trip is visible to other users"
+        },
+        "participants": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "description": "User IDs of participants"
+        }
+    },
+    "required": [
+        "title",
+        "location",
+        "date"
+    ]
+}
